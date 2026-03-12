@@ -1,0 +1,514 @@
+Rank,RO,ST,Locid,City,Airport Name,S/L,Hub,CY 24 Enplanements,CY 23 Enplanements,% Change,Latitude,Longitude
+1.0,SO,GA,ATL,Atlanta,Hartsfield/Jackson Atlanta International,P,L,52511402,"50,950,068",3.06%,33.6324187,-84.4333116
+2.0,SW,TX,DFW,Fort Worth,Dallas-Fort Worth International,P,L,42351316,"39,246,212",7.91%,32.8921983,-97.03912319999999
+3.0,NM,CO,DEN,Denver,Denver International,P,L,40012895,"37,863,967",5.68%,39.847371,-104.6739191
+4.0,GL,IL,ORD,Chicago,Chicago O'Hare International,P,L,38575693,"35,843,104",7.62%,41.9802588,-87.9089858
+5.0,WP,CA,LAX,Los Angeles,Los Angeles International,P,L,37760834,"40,956,673",-7.80%,33.942153,-118.4036052
+6.0,EA,NY,JFK,New York,John F Kennedy International,P,L,31466102,"30,804,355",2.15%,40.6446124,-73.7797278
+7.0,SO,NC,CLT,Charlotte,Charlotte/Douglas International,P,L,28523822,"25,896,224",10.15%,35.2162994,-80.95394280000001
+8.0,WP,NV,LAS,Las Vegas,Harry Reid International,P,L,28244966,"27,896,199",1.25%,36.08309070000001,-115.1482238
+9.0,SO,FL,MCO,Orlando,Orlando International,P,L,27859783,"28,033,205",-0.62%,28.4244422,-81.3104595
+10.0,SO,FL,MIA,Miami,Miami International,P,L,26588002,"24,717,048",7.57%,25.7923496,-80.28230590000001
+11.0,WP,AZ,PHX,Phoenix,Phoenix Sky Harbor International,P,L,25595723,"23,880,504",7.18%,33.435249,-112.010124
+12.0,NM,WA,SEA,Seattle,Seattle-Tacoma International,P,L,25414592,"24,594,210",3.34%,47.4483652,-122.3085927
+13.0,WP,CA,SFO,San Francisco International Airport,San Francisco International,P,L,25078968,"24,191,159",3.67%,37.61911449999999,-122.3816274
+14.0,EA,NJ,EWR,Newark,Newark Liberty International,P,L,24544320,"24,575,320",-0.13%,40.6884837,-74.17686359999999
+15.0,SW,TX,IAH,Houston,George Bush Intcntl/Houston,P,L,23349157,"22,228,844",5.04%,29.9931058,-95.34162549999999
+16.0,NE,MA,BOS,Boston,General Edward Lawrence Logan International,P,L,21090721,"19,962,678",5.65%,42.365602,-71.0096136
+17.0,GL,MN,MSP,Minneapolis,Minneapolis-St Paul International/Wold-Chamberlain,P,L,18054481,"17,019,128",6.08%,44.8850593,-93.2144354
+18.0,SO,FL,FLL,Fort Lauderdale,Fort Lauderdale/Hollywood International,P,L,17096131,"17,063,063",0.19%,26.0731729,-80.1512317
+19.0,EA,NY,LGA,New York,Laguardia,P,L,16715567,"16,173,073",3.35%,40.7766422,-73.8742467
+20.0,GL,MI,DTW,Detroit,Detroit Metro Wayne County,P,L,16110696,"15,378,601",4.76%,42.32971819999999,-83.0424533
+21.0,EA,PA,PHL,Philadelphia,Philadelphia International,P,L,15102261,"13,658,669",10.57%,39.87297969999999,-75.24369870000001
+22.0,NM,UT,SLC,Salt Lake City,Salt Lake City International,P,L,13543570,"12,905,368",4.95%,40.7903145,-111.9771441
+23.0,EA,MD,BWI,Glen Burnie,Baltimore/Washington International Thurgood Marshall,P,L,13221461,"12,849,721",2.89%,39.1774139,-76.6683935
+24.0,EA,VA,IAD,Dulles,Washington Dulles International,P,L,13003234,"12,073,571",7.70%,38.9522483,-77.45788859999999
+25.0,WP,CA,SAN,San Diego,San Diego International,P,L,12780013,"12,190,183",4.84%,32.7328907,-117.1897122
+26.0,EA,VA,DCA,Arlington,Ronald Reagan Washington Ntl,P,L,12750892,"12,365,030",3.12%,38.8501079,-77.039176
+27.0,SO,FL,TPA,Tampa,Tampa International,P,L,12075591,"11,677,632",3.41%,27.9768646,-82.5302804
+28.0,SO,TN,BNA,Nashville,Nashville International,P,L,12058688,"11,227,243",7.41%,36.1248851,-86.6762176
+29.0,SW,TX,AUS,Austin,Austin-Bergstrom International,P,L,10678073,"10,833,443",-1.43%,30.194085,-97.6710889
+30.0,WP,HI,HNL,Honolulu,Daniel K Inouye International,P,L,10449022,"10,149,761",2.95%,21.3186623,-157.9254018
+31.0,GL,IL,MDW,Chicago,Chicago Midway International,P,L,10360093,"10,659,520",-2.81%,41.78677589999999,-87.7521884
+32.0,SW,TX,DAL,Dallas,Dallas Love Field,P,M,8654991,"8,559,052",1.12%,32.8438345,-96.8484951
+33.0,NM,OR,PDX,Portland,Portland International,P,M,8639088,"8,123,054",6.35%,45.5852698,-122.5917184
+34.0,CE,MO,STL,St. Louis,St Louis Lambert International,P,M,7807362,"7,307,561",6.84%,38.7499403,-90.374819
+35.0,SO,NC,RDU,Raleigh,Raleigh-Durham International,P,M,7584394,"7,119,040",6.54%,35.8797678,-78.7855512
+36.0,SW,TX,HOU,Houston,William P Hobby,P,M,7116967,"6,800,320",4.66%,29.6459141,-95.27689509999999
+37.0,WP,CA,SMF,Sacramento,Sacramento International,P,M,6679426,"6,371,910",4.83%,38.694402,-121.5888116
+38.0,SW,LA,MSY,Kenner,Louis Armstrong New Orleans International,P,M,6537092,"6,309,212",3.61%,29.9940319,-90.25965699999999
+39.0,SO,PR,SJU,San Juan,Luis Munoz Marin International,P,M,6490669,"5,985,001",8.45%,18.4395043,-65.9992275
+40.0,CE,MO,MCI,Kansas City,Kansas City International,P,M,5915078,"5,654,068",4.62%,39.3014091,-94.7104536
+41.0,WP,CA,SJC,San Jose,Norman Y Mineta San Jose International,P,M,5822019,"5,958,855",-2.30%,37.3635295,-121.9285932
+42.0,SW,TX,SAT,San Antonio,San Antonio International,P,M,5466684,"5,336,684",2.44%,29.5331282,-98.4705422
+43.0,SO,FL,RSW,Fort Myers,Southwest Florida International,P,M,5425293,"4,963,269",9.31%,26.5318723,-81.75956459999999
+44.0,WP,CA,SNA,Santa Ana,John Wayne/Orange County,P,M,5370273,"5,706,332",-5.89%,33.674687,-117.8692422
+45.0,WP,CA,OAK,Oakland,Oakland San Francisco Bay,P,M,5292736,"5,520,812",-4.13%,37.8043514,-122.2711639
+46.0,GL,IN,IND,Indianapolis,Indianapolis International,P,M,5181947,"4,788,376",8.22%,39.72229919999999,-86.30195619999999
+47.0,GL,OH,CLE,Cleveland,Cleveland-Hopkins International,P,M,4950345,"4,803,822",3.05%,41.4057985,-81.8538669
+48.0,EA,PA,PIT,Pittsburgh,Pittsburgh International,P,M,4862376,"4,493,052",8.22%,40.4386612,-79.99723519999999
+49.0,SO,KY,CVG,Hebron,Cincinnati/Northern Kentucky International,P,M,4500414,"4,287,722",4.96%,39.051351,-84.6671453
+50.0,GL,OH,CMH,Columbus,John Glenn Columbus International,P,M,4387395,"4,095,189",7.14%,39.9999399,-82.8871767
+51.0,SO,FL,PBI,West Palm Beach,Palm Beach International,P,M,4127211,"3,815,977",8.16%,26.6857475,-80.0928165
+52.0,SO,FL,JAX,Jacksonville,Jacksonville International,P,M,3749791,"3,619,739",3.59%,30.4943308,-81.68714969999999
+53.0,WP,CA,ONT,Ontario,Ontario International,P,M,3494554,"3,181,161",9.85%,34.0559976,-117.5980922
+54.0,WP,HI,OGG,Kahului,Kahului,P,M,3415615,"3,745,866",-8.82%,20.8893016,-156.4728725
+55.0,WP,CA,BUR,Burbank,Bob Hope,P,M,3383237,"3,132,029",8.02%,34.1539668,-118.3308624
+56.0,NE,CT,BDL,Windsor Locks,Bradley International,P,M,3285194,"3,122,212",5.22%,41.9388735,-72.68603139999999
+57.0,SO,SC,CHS,Charleston,Charleston AFB/International,P,M,3115194,"3,032,768",2.72%,32.8909785,-80.0691552
+58.0,GL,WI,MKE,Milwaukee,General Mitchell International,P,M,3104054,"2,959,840",4.87%,42.9438861,-87.90076549999999
+59.0,AL,AK,ANC,Anchorage,Ted Stevens Anchorage International,P,M,2767856,"2,681,818",3.21%,61.1769173,-149.9905923
+60.0,SW,NM,ABQ,Albuquerque,Albuquerque International Sunport,P,M,2690218,"2,605,163",3.26%,35.0405314,-106.6097996
+61.0,CE,NE,OMA,Omaha,Eppley Airfield,P,M,2583212,"2,464,418",4.82%,41.3014753,-95.8945207
+62.0,EA,NY,BUF,Buffalo,Buffalo Niagara International,P,M,2499295,"2,291,995",9.04%,42.9394052,-78.73350119999999
+63.0,NM,ID,BOI,Boise,Boise Air Trml/Gowen Field,P,M,2475370,"2,369,164",4.48%,43.56094909999999,-116.2174493
+64.0,EA,VA,RIC,Highland Springs,Richmond International,P,S,2456422,"2,399,239",2.38%,37.5105562,-77.3266991
+65.0,EA,VA,ORF,Norfolk,Norfolk International,P,S,2444897,"2,307,899",5.94%,36.8935106,-76.1993707
+66.0,SO,TN,MEM,Memphis,Memphis International,P,S,2439366,"2,399,876",1.65%,35.0443357,-89.97661869999999
+67.0,WP,NV,RNO,Reno,Reno/Tahoe International,P,S,2377780,"2,251,825",5.59%,39.5053099,-119.7710533
+68.0,SO,KY,SDF,Louisville,Louisville Muhammad Ali International,P,S,2343305,"2,268,034",3.32%,38.1706549,-85.7307673
+69.0,SW,OK,OKC,Oklahoma City,Okc Will Rogers International,P,S,2243575,"2,135,106",5.08%,35.4068476,-97.6101616
+70.0,SO,FL,SRQ,Sarasota,Sarasota/Bradenton International,P,S,2112417,"2,144,736",-1.51%,27.3950766,-82.5537992
+71.0,SW,TX,ELP,El Paso,El Paso International,P,S,2071894,"2,018,137",2.66%,31.8058228,-106.3705379
+72.0,GL,MI,GRR,Grand Rapids,Gerald R Ford International,P,S,2065053,"1,899,740",8.70%,42.8825862,-85.5239553
+73.0,NM,WA,GEG,Spokane,Spokane International,P,S,2064142,"2,002,286",3.09%,47.6212063,-117.5333722
+74.0,WP,CA,LGB,Long Beach,Long Beach (Daugherty Field),P,S,2031810,"1,837,634",10.57%,33.8161064,-118.1512558
+75.0,WP,HI,KOA,Kailua Kona,Ellison Onizuka Kona International at Keahole,P,S,2023899,"2,097,042",-3.49%,19.736916,-156.0429246
+76.0,SO,GA,SAV,Savannah,Savannah/Hilton Head International,P,S,2020753,"1,909,590",5.82%,32.1294229,-81.201871
+77.0,NE,RI,PVD,Warwick,Rhode Island Tf Green International,P,S,1984916,"1,732,909",14.54%,41.723512,-71.42698759999999
+78.0,WP,AZ,TUS,Tucson International Airport,Tucson International,P,S,1959789,"1,925,546",1.78%,32.1145102,-110.9392269
+79.0,SO,SC,MYR,Myrtle Beach,Myrtle Beach International,P,S,1894929,"1,658,984",14.22%,33.6822019,-78.92789429999999
+80.0,WP,HI,LIH,Lihue,Lihue,P,S,1776627,"1,814,359",-2.08%,21.9742235,-159.3672769
+81.0,SO,TN,TYS,Alcoa,McGhee Tyson,P,S,1639080,"1,382,197",18.59%,35.806504,-83.9982326
+82.0,SW,OK,TUL,Tulsa,Tulsa International,P,S,1627181,"1,571,600",3.54%,36.2011836,-95.88496459999999
+83.0,WP,CA,PSP,Palm Springs,Palm Springs International,P,S,1617586,"1,625,327",-0.48%,33.8303194,-116.5070468
+84.0,SO,AL,BHM,Birmingham,Birmingham-Shuttlesworth International,P,S,1596510,"1,499,027",6.50%,33.5625094,-86.7541573
+85.0,CE,IA,DSM,Des Moines,Des Moines International,P,S,1555454,"1,519,262",2.38%,41.5341343,-93.65882830000001
+86.0,SO,FL,PNS,Pensacola,Pensacola International,P,S,1528204,"1,365,976",11.88%,30.4737579,-87.1861041
+87.0,EA,NY,ALB,Albany,Albany International,P,S,1490673,"1,376,492",8.30%,42.7480103,-73.8025766
+88.0,EA,NY,SYR,Syracuse,Syracuse Hancock International,P,S,1486554,"1,412,853",5.22%,43.1112166,-76.114268
+89.0,SO,FL,SFB,Sanford,Orlando Sanford International,P,S,1412954,"1,446,884",-2.35%,28.7760155,-81.234467
+90.0,SO,SC,GSP,Greer,Greenville Spartanburg International,P,S,1412702,"1,258,724",12.23%,34.8959008,-82.2172338
+91.0,EA,NY,ROC,Rochester,Frederick Douglass/Greater Rochester International,P,S,1331837,"1,325,357",0.49%,43.1164111,-77.6747767
+92.0,NM,MT,BZN,Bozeman,Bozeman Yellowstone International,P,S,1321790,"1,230,110",7.45%,45.7784043,-111.1612273
+93.0,WP,CA,FAT,Fresno,Fresno Yosemite International,P,S,1318250,"1,201,789",9.69%,36.7782273,-119.7165417
+94.0,NM,CO,COS,Colorado Springs,City of Colorado Springs Municipal,P,S,1248261,"1,192,123",4.71%,38.8353142,-104.8216009
+95.0,SO,FL,PIE,Clearwater,St Pete-Clearwater International,P,S,1228048,"1,246,323",-1.47%,27.9122109,-82.6891001
+96.0,NE,ME,PWM,Portland,Portland International Jetport,P,S,1221913,"1,114,714",9.62%,43.6460188,-70.30635219999999
+97.0,EA,NY,HPN,White Plains,Westchester County,P,S,1182384,"1,156,719",2.22%,41.0332209,-73.7650415
+98.0,SO,FL,VPS,Valparaiso,Eglin AFB/Destin-Ft Walton Beach,P,S,1164880,"1,116,717",4.31%,30.4635583,-86.5533382
+99.0,GL,WI,MSN,Madison,Dane County Regional/Truax Field,P,S,1156399,"1,037,983",11.41%,43.1388867,-89.336925
+100.0,SW,AR,LIT,Little Rock,Bill and Hillary Clinton Ntl/Adams Field,P,S,1145693,"1,097,472",4.39%,34.7315031,-92.2233332
+101.0,SW,AR,XNA,Bentonville,Northwest Arkansas Ntl,P,S,1123106,"972,907",15.44%,36.3723561,-94.21021410000002
+102.0,SO,NC,AVL,Asheville,Asheville Regional,P,S,1096465,"1,125,935",-2.62%,35.4348962,-82.53785409999999
+103.0,SO,NC,GSO,Greensboro,Piedmont Triad International,P,S,985563,"903,776",9.05%,36.1029481,-79.9335219
+104.0,WP,AZ,IWA,Mesa,Mesa Gateway,P,S,978296,"964,132",1.47%,33.3089787,-111.6559353
+105.0,SO,FL,PGD,Punta Gorda,Punta Gorda,P,S,957136,"949,732",0.78%,26.9297836,-82.0453664
+106.0,WP,GU,GUM,Tamuning,Guam International,P,S,932832,"860,519",8.40%,13.4856449,144.8001378
+107.0,SO,FL,ECP,Panama City,Northwest Florida Beaches International,P,S,918470,"816,642",12.47%,30.3548543,-85.7995134
+108.0,CE,KS,ICT,Wichita,Wichita Dwight D Eisenhower Ntl,P,S,885585,"843,273",5.02%,37.6493348,-97.4273195
+109.0,NM,OR,EUG,Eugene,Mahlon Sweet Field,P,S,824952,"841,919",-2.02%,44.1217811,-123.2159003
+110.0,SO,VI,STT,Charlotte Amalie,Cyril E King,P,S,821945,"705,196",16.56%,18.3418571,-64.93106
+111.0,SO,AL,HSV,Huntsville,Huntsville International-Carl T Jones Field,P,S,804665,"724,147",11.12%,34.6376902,-86.7768273
+112.0,SO,KY,LEX,Lexington,Blue Grass,P,S,776297,"665,667",16.62%,38.00326889999999,-84.5694204
+113.0,SW,TX,MAF,Midland,Midland International Air And Space Port,P,S,761865,"684,419",11.32%,31.9417386,-102.2047497
+114.0,CE,IA,CID,Cedar Rapids,The Eastern Iowa,P,S,759978,"691,094",9.97%,41.8858673,-91.7083676
+115.0,SO,FL,EYW,Key West,Key West International,P,S,740762,"675,343",9.69%,24.5536707,-81.7549737
+116.0,SO,NC,ILM,Wilmington,Wilmington International,P,S,737065,"655,912",12.37%,34.267045,-77.91046659999999
+117.0,EA,PA,MDT,Harrisburg,Harrisburg International,P,S,727163,"654,791",11.05%,40.1928753,-76.7538275
+118.0,CE,MO,SGF,Springfield,Springfield-Branson Ntl,P,S,702338,"632,705",11.01%,37.2454917,-93.3909351
+119.0,GL,SD,FSD,Sioux Falls,Joe Foss Field,P,S,701353,"655,505",6.99%,43.5828065,-96.7402171
+120.0,WP,CA,SBA,Santa Barbara,Santa Barbara Municipal,P,S,696396,"638,802",9.02%,34.4274791,-119.8420269
+121.0,EA,NY,ISP,Islip,Long Island MacArthur,P,S,682804,"641,423",6.45%,40.7956382,-73.0987574
+122.0,WP,HI,ITO,Hilo,Hilo International,P,S,680640,"684,175",-0.52%,19.7184326,-155.0428745
+123.0,NE,VT,BTV,Burlington,Patrick Leahy Burlington International,P,S,670636,"649,557",3.25%,44.4728059,-73.1514988
+124.0,SO,SC,CAE,Columbia,Columbia Metro,P,S,654460,"593,590",10.25%,33.941917,-81.1220015
+125.0,NE,NH,MHT,Manchester,Manchester Boston Regional,P,S,633257,"645,158",-1.84%,42.929687,-71.4352177
+126.0,SW,TX,MFE,McAllen,McAllen International,P,S,625670,"513,770",21.78%,26.1770587,-98.2391389
+127.0,GL,OH,DAY,Dayton,James M Cox Dayton International,P,S,624995,"594,188",5.18%,39.90252419999999,-84.2217719
+128.0,SO,MS,JAN,Jackson,Jackson-Medgar Wiley Evers International,P,S,616695,"628,321",-1.85%,32.3148675,-90.0805403
+129.0,SW,TX,HRL,Harlingen,Valley International,P,S,603561,"536,510",12.50%,26.2234764,-97.6623631
+130.0,NM,OR,RDM,Redmond,Roberts Field,P,S,601152,"558,804",7.58%,44.253025,-121.1608351
+131.0,NE,CT,HVN,New Haven,Tweed/New Haven,P,S,589409,"490,255",20.22%,41.263426,-72.8863867
+132.0,AL,AK,FAI,Fairbanks,Fairbanks International,P,S,574012,"548,679",4.62%,64.8155444,-147.8594616
+133.0,SW,TX,LBB,Lubbock,Lubbock Preston Smith International,P,S,563180,"543,363",3.65%,33.6565685,-101.8222599
+134.0,SO,TN,CHA,Chattanooga,Lovell Field,P,S,557741,"488,024",14.29%,35.0374486,-85.19701119999999
+135.0,GL,ND,FAR,Fargo,Hector International,P,S,552860,"522,976",5.71%,46.9218308,-96.81670249999999
+136.0,GL,WI,ATW,Appleton,Appleton International,P,S,540349,"474,885",13.79%,44.2605,-88.5111
+137.0,NM,WY,JAC,Jackson,Jackson Hole,P,S,518754,"494,863",4.83%,43.4799291,-110.7624282
+138.0,NM,MT,MSO,Missoula,Missoula Montana,P,S,511553,"458,429",11.59%,46.918811,-114.0835665
+139.0,NM,MT,GPI,Kalispell,Glacier Park International,P,S,503816,"456,285",10.42%,48.3067907,-114.2520727
+140.0,NM,OR,MFR,Medford,Rogue Valley International/Medford,P,S,503733,"478,121",5.36%,42.3744821,-122.8739283
+141.0,EA,NJ,ACY,Atlantic City,Atlantic City International,P,N,489848,"437,812",11.89%,39.4528283,-74.5714431
+142.0,NM,WA,PSC,Pasco,Tri-Cities,P,N,476639,"438,076",8.80%,46.2305049,-119.0922316
+143.0,NM,MT,BIL,Billings,Billings Logan International,P,N,475334,"428,868",10.83%,45.80350809999999,-108.5379142
+144.0,SO,FL,TLH,Tallahassee,Tallahassee International,P,N,469318,"416,501",12.68%,30.3954251,-84.3450525
+145.0,NM,UT,PVU,Provo,Provo Municipal,P,N,455219,"415,197",9.64%,40.215021,-111.7119443
+146.0,GL,IN,SBN,South Bend,South Bend International,P,N,454920,"411,377",10.58%,41.7077069,-86.3157986
+147.0,EA,PA,ABE,Allentown,Lehigh Valley International,P,N,447899,"419,604",6.74%,40.6510611,-75.44388529999999
+148.0,AL,AK,JNU,Juneau,Juneau International,P,N,436457,"440,279",-0.87%,58.3566387,-134.5774071
+149.0,SO,MS,GPT,Gulfport,Gulfport-Biloxi International,P,N,424624,"376,980",12.64%,30.413145,-89.07273719999999
+150.0,GL,IN,FWA,Fort Wayne,Fort Wayne International,P,N,424491,"392,876",8.05%,40.9774304,-85.19598599999999
+151.0,SW,LA,BTR,Baton Rouge,"Baton Rouge Metro, Ryan Field",P,N,419446,"377,665",11.06%,30.4514677,-91.18714659999999
+152.0,GL,SD,RAP,Rapid City,Rapid City Regional,P,N,418183,"345,532",21.03%,44.0383798,-103.0605163
+153.0,SW,TX,AMA,Amarillo,Rick Husband Amarillo International,P,N,402315,"397,983",1.09%,35.2182002,-101.7063889
+154.0,GL,MI,TVC,Traverse City,Cherry Capital,P,N,393108,"347,763",13.04%,44.7414276,-85.5792797
+155.0,WP,CA,STS,Santa Rosa,Charles M Schulz/Sonoma County,P,N,382556,"318,197",20.23%,38.5084281,-122.8133251
+156.0,EA,VA,ROA,Roanoke,Roanoke/Blacksburg Regional (Woodrum Field),P,N,382103,"345,561",10.57%,37.3205785,-79.97037619999999
+157.0,GL,OH,CAK,Akron,Akron-Canton Regional,P,N,380232,"344,002",10.53%,40.91509909707583,-81.44556529507881
+158.0,NE,ME,BGR,Bangor,Bangor International,P,N,376456,"357,301",5.36%,44.80801779999999,-68.81658709999999
+159.0,SW,TX,CRP,Corpus Christi,Corpus Christi International,P,N,369393,"352,224",4.87%,27.7723852,-97.50216359999999
+160.0,WP,CA,SBP,San Luis Obispo,San Luis Obispo County Regional,P,N,366428,"324,925",12.77%,35.2375699,-120.6420121
+161.0,SO,PR,BQN,Aguadilla,Rafael Hernandez,P,N,360645,"432,822",-16.68%,18.4704956,-67.0807149
+162.0,SW,LA,SHV,Shreveport,Shreveport Regional,P,N,352281,"308,925",14.03%,32.4546292,-93.8284795
+163.0,EA,VA,CHO,Charlottesville-Albemarle Airport,Charlottesville-Albemarle,P,N,351138,"308,485",13.83%,38.1390405,-78.4517714
+164.0,NM,CO,ASE,Aspen,Aspen-Pitkin County/Sardy Field,P,N,349781,"309,411",13.05%,39.2212671,-106.8676274
+165.0,SO,FL,MLB,Melbourne,Melbourne Orlando International,P,N,348283,"363,844",-4.28%,28.1012659,-80.645078
+166.0,GL,IL,PIA,Peoria,General Downing - Peoria International,P,N,343114,"315,482",8.76%,40.6655468,-89.6955242
+167.0,GL,WI,GRB,Green Bay,Green Bay/Austin Straubel International,P,N,338127,"330,492",2.31%,44.4923396,-88.12775409999999
+168.0,SO,FL,DAB,Daytona Beach,Daytona Beach International,P,N,337763,"348,080",-2.96%,29.1801685,-81.0597785
+169.0,GL,IL,MLI,Moline,Quad Cities International,P,N,326888,"272,481",19.97%,41.4496341,-90.50827059999999
+170.0,SO,AL,MOB,Mobile,Mobile Regional,P,N,314406,"275,342",14.19%,30.6924859,-88.2455489
+171.0,WP,CA,MRY,Monterey,Monterey Regional,P,N,305434,"259,778",17.58%,36.5871457,-121.8462322
+172.0,NM,ID,IDA,Idaho Falls,Idaho Falls Regional,P,N,301674,"270,140",11.67%,43.5152294,-112.0678843
+173.0,SO,GA,AGS,Augusta,Augusta Regional at Bush Field,P,N,299141,"280,553",6.63%,33.3702411,-81.96497450000001
+174.0,GL,ND,BIS,Bismarck,Bismarck Municipal,P,N,295900,"258,780",14.34%,46.7754184,-100.7567371
+175.0,SO,FL,GNV,Gainesville,Gainesville Regional,P,N,290563,"273,366",6.29%,29.68654849999999,-82.276659
+176.0,GL,MI,FNT,Flint,Bishop International,P,N,285088,"281,903",1.13%,42.9637024,-83.74643329999999
+177.0,NM,CO,EGE,Eagle,Eagle County Regional,P,N,282849,"226,950",24.63%,39.6423103,-106.9169991
+178.0,NM,WA,PAE,Everett,Seattle Paine Field International,P,N,275996,"306,499",-9.95%,47.908145,-122.2813974
+179.0,NM,CO,GJT,Grand Junction,Grand Junction Regional,P,N,270935,"243,808",11.13%,39.1222307,-108.5291468
+180.0,NM,WA,BLI,Bellingham,Bellingham International,P,N,266703,"311,234",-14.31%,48.7955792,-122.5330643
+181.0,SO,VI,STX,Christiansted,Henry E Rohlsen,P,N,265243,"235,392",12.68%,17.699152,-64.7971075
+182.0,NM,CO,MTJ,Montrose,Montrose Regional,P,N,264973,"244,266",8.48%,38.4804616,-107.8684973
+183.0,SW,LA,LFT,Lafayette,Lafayette Regional/Paul Fournet Field,P,N,264471,"229,831",15.07%,30.204875,-91.9888222
+184.0,NM,CO,DRO,Durango,Durango-La Plata County,P,N,250640,"217,357",15.31%,37.2739528,-107.8792499
+185.0,EA,NJ,TTN,Trenton,Trenton Mercer,P,N,241950,"326,300",-25.85%,40.2201787,-74.7642295
+186.0,WP,MP,GSN,Saipan,Francisco C Ada/Saipan International,P,N,234042,"218,374",7.17%,15.1197429,145.7282789
+187.0,SO,TN,TRI,Bristol/Johnson/Kingsport,Tri-Cities,P,N,229860,"220,977",4.02%,36.48167310000001,-82.4077169
+188.0,NM,CO,HDN,Hayden,Yampa Valley,P,N,226830,"206,236",9.99%,40.4853168,-107.2199961
+189.0,EA,PA,AVP,Avoca,Wilkes-Barre/Scranton International,P,N,219572,"174,061",26.15%,41.3377564,-75.7237821
+190.0,SW,LA,AEX,Alexandria,Alexandria International,P,N,204603,"176,351",16.02%,31.3274006,-92.5451921
+191.0,EA,WV,CRW,Charleston,West Virginia International Yeager,P,N,202303,"194,898",3.80%,38.3714489,-81.5934922
+192.0,WP,CA,BFL,Bakersfield,Meadows Field,P,N,195148,"174,891",11.58%,35.4357067,-119.0574886
+193.0,SO,AL,MGM,Montgomery,Montgomery Regional (Dannelly Field),P,N,193746,"181,927",6.50%,32.3047762,-86.3906452
+194.0,GL,IN,EVV,Evansville,Evansville Regional,P,N,189706,"165,186",14.84%,38.0433641,-87.52717539999999
+195.0,SW,TX,BRO,Brownsville,Brownsville/South Padre Island International,P,N,188157,"176,056",6.87%,25.947508,-97.505974
+196.0,NM,MT,GTF,Great Falls,Great Falls International,P,N,186778,"177,290",5.35%,47.4825016,-111.3566299
+197.0,SW,NM,SAF,Santa Fe,Santa Fe Regional,P,N,180248,"140,257",28.51%,35.6182563,-106.0845315
+198.0,SW,TX,LRD,Laredo,Laredo International,P,N,172726,"151,114",14.30%,27.5430371,-99.46214959999999
+199.0,GL,ND,MOT,Minot,Minot International,P,N,169463,"146,874",15.38%,48.2559683,-101.2879102
+200.0,SO,NC,FAY,Fayetteville,Fayetteville Regional/Grannis Field,P,N,168117,"167,572",0.33%,34.992579,-78.884664
+201.0,AL,AK,BET,Bethel,Bethel,P,N,165846,"153,548",8.01%,60.79425899999999,-161.7694402
+202.0,GL,IL,BMI,Bloomington-Normal Airport,Central Il Regional/Bloomington-Normal,P,N,161971,"164,672",-1.64%,40.4787411,-88.918708
+203.0,NM,UT,SGU,St. George,St George Regional,P,N,161201,"136,411",18.17%,37.0968017,-113.5539707
+204.0,NE,MA,ACK,Nantucket,Nantucket Memorial,P,N,154173,"137,664",11.99%,41.2569516,-70.0637506
+205.0,GL,IL,BLV,Belleville,Scott AFB/Midamerica St Louis,P,N,152632,"147,421",3.53%,38.5474848,-89.81574429999999
+206.0,AL,AK,KTN,Ketchikan,Ketchikan International,P,N,152082,"148,645",2.31%,55.3546187,-131.7122667
+207.0,SO,NC,OAJ,Richlands,Albert J Ellis,P,N,145901,"133,839",9.01%,34.8290359,-77.60694579999999
+208.0,EA,NY,SWF,Newburgh,New York Stewart International,P,N,143310,"129,610",10.57%,41.4984032,-74.1008627
+209.0,GL,OH,LCK,Columbus,Rickenbacker International,P,N,143035,"149,363",-4.24%,39.8173811,-82.9358462
+210.0,SO,PR,PSE,Ponce,Mercedita,P,N,137553,"142,076",-3.18%,18.0138931,-66.5492297
+211.0,GL,MN,DLH,Duluth,Duluth International,P,N,135966,"128,109",6.13%,46.83836669999999,-92.1800442
+212.0,EA,PA,UNV,State College,State College Regional,P,N,134128,"138,860",-3.41%,40.8513145,-77.8508453
+213.0,WP,CA,ACV,Arcata,California Redwood Coast-Humboldt County,P,N,133682,"117,972",13.32%,40.8665166,-124.0828396
+214.0,GL,IL,RFD,Rockford,Chicago/Rockford International,P,N,132154,"120,494",9.68%,42.2018417,-89.095819
+215.0,SO,NC,JQF,Concord,Concord-Padgett Regional,P,N,132000,"119,072",10.86%,35.3804095,-80.7141408
+216.0,CE,NE,LNK,Lincoln,Lincoln,P,N,129968,"131,882",-1.45%,40.8136634,-96.7025764
+217.0,EA,DE,ILG,Wilmington,New Castle,P,N,125071,"133,377",-6.23%,39.6620397,-75.5668166
+218.0,GL,MI,LAN,Clinton (Township of),Capital Region International,P,N,123608,"115,895",6.66%,42.600075,-82.93211680000002
+219.0,NM,ID,SUN,Hailey,Friedman Memorial,P,N,121123,"109,368",10.75%,43.5065471,-114.3012455
+221.0,SW,TX,GRK,Killeen,Robert Gray AAF,P,N,117523,"113,701",3.36%,31.0736857,-97.83563529999999
+222.0,NE,MA,ORH,Worcester,Worcester Regional,P,N,112872,"104,747",7.76%,42.26742309999999,-71.8752415
+223.0,GL,MI,MBS,Saginaw,MBS International,P,N,110822,"93,545",18.47%,43.5386272,-84.0821024
+224.0,SO,SC,HXD,Hilton Head Island,Hilton Head,P,N,108775,"103,964",4.63%,32.2436781,-80.7440543
+225.0,SW,LA,MLU,Monroe,Monroe Regional,P,N,105274,"96,964",8.57%,32.51023110000001,-92.0436229
+226.0,CE,MO,COU,Columbia,Columbia Regional,P,N,103081,"97,779",5.42%,38.8173141,-92.2215499
+227.0,NM,MT,HLN,Helena,Helena Regional,P,N,101591,"88,319",15.03%,46.6095791,-111.9902266
+228.0,NE,NH,PSM,Portsmouth,Portsmouth International at Pease,P,N,100298,"57,448",74.59%,43.07906260000001,-70.8200208
+229.0,GL,ND,XWA,Williston,Williston Basin International,P,N,99735,"82,258",21.25%,,
+230.0,NM,WY,CPR,Casper,Casper/Natrona County International,P,N,99658,"87,181",14.31%,,
+231.0,GL,MN,RST,Rochester,Rochester International,P,N,98537,"93,490",5.40%,,
+232.0,AL,AK,SIT,Sitka,Sitka Rocky Gutierrez,P,N,98066,"96,214",1.92%,,
+233.0,AL,AK,SCC,Deadhorse,Deadhorse,P,N,96967,"82,296",17.83%,,
+234.0,SW,TX,ABI,Abilene,Abilene Regional,P,N,94579,"79,831",18.47%,,
+235.0,EA,WV,HTS,Huntington,Tri-State/Milton J Ferguson Field,P,N,93330,"88,888",5.00%,,
+236.0,EA,NY,PBG,Plattsburgh,Plattsburgh International,P,N,92960,"72,150",28.84%,,
+237.0,GL,MI,AZO,Kalamazoo,Kalamazoo/Battle Creek International,P,N,92510,"87,626",5.57%,,
+238.0,GL,ND,GFK,Grand Forks,Grand Forks International,P,N,92482,"93,877",-1.49%,,
+239.0,SW,LA,LCH,Lake Charles,Lake Charles Regional,P,N,90791,"82,425",10.15%,,
+240.0,GL,WI,CWA,Mosinee,Central Wisconsin,P,N,90087,"84,775",6.27%,,
+241.0,WP,CA,RDD,Redding,Redding Regional,P,N,88676,"87,670",1.15%,,
+242.0,SO,FL,VRB,Vero Beach,Vero Beach Regional,P,N,88608,"42,329",109.33%,,
+243.0,SO,NC,EWN,New Bern,Coastal Carolina Regional,P,N,86653,"59,159",46.47%,,
+244.0,GL,IL,CMI,Savoy,University of Illinois/Willard,P,N,86626,"70,184",23.43%,,
+245.0,AL,AK,ADQ,Kodiak,Kodiak,P,N,86579,"85,183",1.64%,,
+246.0,CE,KS,MHK,Manhattan,Manhattan Regional,P,N,85901,"51,412",67.08%,,
+247.0,EA,NY,ELM,Elmira,Elmira/Corning Regional,P,N,85696,"85,034",0.78%,,
+248.0,WP,AZ,NYL,Yuma,Yuma MCAS/Yuma International,P,N,85227,"94,364",-9.68%,,
+249.0,WP,HI,MKK,Kaunakakai,Molokai,P,N,84029,"85,341",-1.54%,,
+250.0,NE,MA,MVY,Vineyard Haven,Martha's Vineyard,P,N,83419,"83,621",-0.24%,,
+251.0,EA,VA,LYH,Timberlake,Lynchburg Regional/Preston Glenn Field,P,N,81477,"74,730",9.03%,,
+252.0,WP,AZ,FLG,- Flagstaff,Flagstaff Pulliam,P,N,79081,"73,992",6.88%,,
+253.0,EA,PA,LBE,Latrobe,Arnold Palmer Regional,P,N,76437,"76,925",-0.63%,,
+254.0,AL,AK,ENA,Kenai,Kenai Municipal,P,N,75395,"67,062",12.43%,,
+255.0,EA,NY,ITH,Ithaca,Ithaca Tompkins International,P,N,69613,"60,848",14.40%,,
+256.0,AL,AK,OME,Nome,Nome,P,N,69593,"66,883",4.05%,,
+258.0,EA,VA,PHF,Newport News,Newport News/Williamsburg International,P,N,68787,"69,541",-1.08%,,
+259.0,SW,TX,CLL,College Station,Easterwood Field,P,N,68316,"60,072",13.72%,,
+260.0,CE,NE,GRI,Grand Island,Central Nebraska Regional,P,N,67747,"65,092",4.08%,,
+261.0,GL,OH,TOL,Toledo,Eugene F Kranz Toledo Express,P,N,66614,"70,346",-5.31%,,
+262.0,NM,WA,PUW,Pullman,Pullman/Moscow Regional,P,N,64580,"63,835",1.17%,,
+263.0,WP,CA,SCK,Stockton,Stockton Metro,P,N,63668,"67,688",-5.94%,,
+264.0,SO,GA,CSG,Columbus,Columbus,P,N,63422,"65,701",-3.47%,,
+265.0,AL,AK,OTZ,Kotzebue,Ralph Wien Memorial,P,N,60547,"60,124",0.70%,,
+266.0,EA,MD,SBY,Salisbury,Salisbury-Ocean City Wicomico Regional,P,N,60442,"52,236",15.71%,,
+267.0,WP,NV,BVU,Boulder City,Boulder City Municipal,P,N,59617,"49,841",19.61%,,
+268.0,SW,AR,FSM,Fort Smith,Fort Smith Regional,P,N,59250,"58,615",1.08%,,
+269.0,EA,NY,IAG,Niagara Falls,Niagara Falls International,P,N,59119,"52,631",12.33%,,
+270.0,NM,CO,GUC,Gunnison,Gunnison-Crested Butte Regional,P,N,58804,"49,588",18.59%,,
+271.0,NM,ID,LWS,Lewiston,Lewiston/Nez Perce County,P,N,55467,"36,761",50.89%,,
+272.0,SW,TX,ACT,Waco,Waco Regional,P,N,53849,"51,867",3.82%,,
+273.0,GL,IL,SPI,Springfield,Abraham Lincoln Capital,P,N,51784,"50,513",2.52%,,
+274.0,SW,TX,TYR,Tyler,Tyler Pounds Regional,P,N,51296,"50,155",2.27%,,
+275.0,SW,TX,SJT,San Angelo,San Angelo Regional/Mathis Field,P,N,49493,"51,865",-4.57%,,
+276.0,SW,NM,ROW,Roswell,Roswell Air Center,P,N,48740,"44,943",8.45%,,
+277.0,SO,MS,GTR,Columbus,Golden Triangle Regional,P,N,47323,"42,509",11.32%,,
+278.0,EA,PA,ERI,Erie,Erie International/Tom Ridge Field,P,N,46810,"47,206",-0.84%,,
+279.0,SO,GA,VLD,Valdosta,Valdosta Regional,P,N,46744,"42,160",10.87%,,
+281.0,SW,OK,LAW,Lawton,Lawton-Fort Sill Regional,P,N,45031,"45,716",-1.50%,,
+282.0,WP,AS,PPG,Pago Pago,Pago Pago International,P,N,44656,"43,467",2.74%,,
+283.0,GL,MI,SAW,Gwinn,Marquette/Sawyer Regional,P,N,44574,"42,660",4.49%,,
+284.0,NM,WA,EAT,East Wenatchee,Pangborn Memorial,P,N,44459,"27,655",60.76%,,
+285.0,AL,AK,BRW,Barrow,Wiley Post-Will Rogers Memorial,P,N,43364,"41,579",4.29%,,
+286.0,SO,GA,BQK,Brunswick,Brunswick Golden Isles,P,N,42771,"33,832",26.42%,,
+287.0,SO,NC,PGV,Greenville,Pitt-Greenville,P,N,42318,"34,824",21.52%,,
+288.0,EA,WV,CKB,Clarksburg,North Central West Virginia,P,N,42288,"42,736",-1.05%,,
+289.0,EA,MD,HGR,Hagerstown,Hagerstown Regional/Richard A Henson Field,P,N,41508,"32,331",28.38%,,
+290.0,NM,WA,YKM,Yakima,Yakima Air Trml/McAllister Field,P,N,41471,"24,044",72.48%,,
+291.0,GL,WI,LSE,La Crosse,La Crosse Regional,P,N,40608,"43,681",-7.04%,,
+292.0,SO,AL,DHN,Dothan,Dothan Regional,P,N,39339,"35,667",10.30%,,
+293.0,AL,AK,AKN,King Salmon,King Salmon,P,N,39289,"38,021",3.33%,,
+294.0,SO,PR,VQS,Vieques,Antonio Rivera Rodriguez,P,N,37756,"28,961",30.37%,,
+295.0,NM,WY,COD,Cody,Yellowstone Regional,P,N,37437,"34,711",7.85%,,
+296.0,NM,WA,ALW,Walla Walla,Walla Walla Regional,P,N,36873,"26,465",39.33%,,
+297.0,SW,AR,TXK,Texarkana,Texarkana Regional-Webb Field,P,N,36307,"41,951",-13.45%,,
+298.0,SW,TX,GGG,Longview,East Texas Regional,P,N,35057,"32,613",7.49%,,
+299.0,SW,OK,SWO,Stillwater,Stillwater Regional,P,N,34729,"35,358",-1.78%,,
+300.0,AL,AK,DLG,Dillingham,Dillingham,P,N,34656,"34,815",-0.46%,,
+301.0,SW,TX,BPT,Beaumont,Jack Brooks Regional,P,N,33907,"32,150",5.47%,,
+302.0,AL,AK,MRI,Anchorage,Merrill Field,P,N,32601,"32,219",1.19%,,
+303.0,NM,ID,TWF,Twin Falls,Joslin Field/Magic Valley Regional,P,N,31734,"19,871",59.70%,,
+304.0,CE,KS,GCK,Garden City,Garden City Regional,P,N,31167,"27,856",11.89%,,
+305.0,GL,MI,PLN,Pellston,Pellston Regional/Emmet County,P,N,31060,"22,264",39.51%,,
+306.0,WP,MP,TNI,Tinian (Municipality),Francisco Manglona Borja/Tinian International,P,N,30538,"26,143",16.81%,,
+307.0,NM,WY,GCC,Gillette,Northeast Wyoming Regional,P,N,30321,"26,784",13.21%,,
+308.0,SO,GA,ABY,Albany,Southwest Georgia Regional,P,N,30295,"30,025",0.90%,,
+309.0,SW,TX,SPS,Wichita Falls,Sheppard AFB/Wichita Falls Municipal,P,N,29702,"25,075",18.45%,,
+310.0,WP,AZ,1G4,Peach Springs,Grand Canyon West,P,N,29597,"33,982",-12.90%,,
+311.0,NM,WY,SHR,Sheridan,Sheridan County,P,N,29471,"26,641",10.62%,,
+312.0,NM,WA,BFI,Seattle,Boeing Field/King County International,P,N,28769,"27,446",4.82%,,
+314.0,GL,MN,BJI,Bemidji,Bemidji Regional,P,N,28536,"25,179",13.33%,,
+315.0,CE,IA,SUX,Sioux City,Sioux Gateway/Brig General Bud Day Field,P,N,28299,"27,111",4.38%,,
+316.0,NM,OR,SLE,Salem,McNary Field,P,N,28119,"6,993",302.10%,,
+317.0,NM,WY,CYS,Cheyenne,Cheyenne Regional/Jerry Olson Field,P,N,27602,"13,132",110.19%,,
+318.0,AL,AK,HOM,Homer,Homer,P,N,27482,"34,682",-20.76%,,
+319.0,GL,MI,CIU,Sault Ste. Marie,Chippewa County International,P,N,26482,"22,166",19.47%,,
+320.0,SW,NM,HOB,Hobbs,Lea County Regional,P,N,26212,"22,187",18.14%,,
+321.0,GL,ND,DIK,Dickinson,Dickinson/Theodore Roosevelt Regional,P,N,26146,"24,123",8.39%,,
+322.0,GL,MI,CMX,Hancock,Houghton County Memorial,P,N,25833,"23,355",10.61%,,
+323.0,NE,MA,HYA,Hyannis,Cape Cod Gateway,P,N,25626,"17,472",46.67%,,
+324.0,WP,AZ,PRC,Prescott,Prescott Regional/Ernest A Love Field,P,N,25316,"24,583",2.98%,,
+325.0,AL,AK,PSG,Petersburg,Petersburg James A Johnson,P,N,25209,"24,921",1.16%,,
+326.0,WP,HI,LNY,Lanai City,Lanai,P,N,25186,"34,430",-26.85%,,
+328.0,GL,WI,RHI,Rhinelander,Rhinelander/Oneida County,P,N,24826,"20,991",18.27%,,
+329.0,SO,SC,FLO,Florence,Florence Regional,P,N,24728,"22,734",8.77%,,
+330.0,NM,ID,PIH,Arbon Valley,Pocatello Regional,P,N,24610,"17,504",40.60%,,
+331.0,EA,NY,BGM,Binghamton,Greater Binghamton/Edwin A Link Field,P,N,24496,"36,647",-33.16%,,
+332.0,SO,FL,LAL,Lakeland,Lakeland Linder International,P,N,24185,224,10696.88%,,
+333.0,GL,MN,STC,St. Cloud,St. Cloud Regional,P,N,23885,"19,556",22.14%,,
+334.0,GL,SD,ABR,Aberdeen,Aberdeen Regional,P,N,23705,"22,112",7.20%,,
+335.0,CE,KS,SLN,Salina,Salina Regional,P,N,23456,"15,080",55.54%,,
+336.0,EA,NY,ART,Watertown,Watertown International,P,N,23188,"21,524",7.73%,,
+337.0,AL,AK,DUT,Unalaska,Unalaska,P,N,22712,"19,201",18.29%,,
+338.0,WP,AZ,PGA,Page,Page Municipal,P,N,22400,"15,974",40.23%,,
+339.0,GL,WI,EAU,Eau Claire,Chippewa Valley Regional,P,N,22289,"25,856",-13.80%,,
+342.0,NE,ME,PQI,Presque Isle,Presque Isle International,P,N,21633,"19,269",12.27%,,
+343.0,NM,WY,RIW,Riverton,Central Wyoming Regional,P,N,21624,"15,350",40.87%,,
+344.0,NM,WY,RKS,Rock Springs,Southwest Wyoming Regional,P,N,21541,"16,158",33.31%,,
+345.0,NM,OR,OTH,North Bend,Southwest Oregon Regional,P,N,20495,"19,590",4.62%,,
+346.0,WP,CA,SBD,San Bernardino,San Bernardino International,P,N,20147,"27,349",-26.33%,,
+347.0,SO,PR,RVR,Ceiba,Jose Aponte De La Torre,P,N,19681,"19,786",-0.53%,,
+348.0,GL,MI,IMT,Iron Mountain,Ford,P,N,19483,"17,966",8.44%,,
+349.0,NM,WY,LAR,Laramie,Laramie Regional,P,N,19061,"18,094",5.34%,,
+350.0,AL,AK,CDV,Cordova,Merle K (Mudhole) Smith,P,N,18641,"18,244",2.18%,,
+351.0,CE,MO,JLN,Joplin,Joplin Regional,P,N,18362,"14,420",27.34%,,
+352.0,EA,PA,JST,Johnstown,John Murtha Johnstown/Cambria County,P,N,17690,"14,253",24.11%,,
+353.0,WP,CA,CRQ,Carlsbad,McClellan-Palomar,P,N,17434,"4,329",302.73%,,
+354.0,GL,MI,ESC,Escanaba,Delta County,P,N,17120,"15,659",9.33%,,
+355.0,SO,GA,MCN,Macon,Middle Georgia Regional,P,N,17020,"15,832",7.50%,,
+356.0,SO,MS,MEI,Meridian,Key Field,P,N,17003,"15,513",9.60%,,
+357.0,SO,PR,SIG,San Juan,Fernando Luis Ribas Dominicci,P,N,16844,"13,447",25.26%,,
+359.0,CE,NE,LBF,North Platte,North Platte Regional/Lee Bird Field,P,N,16537,"14,371",15.07%,,
+360.0,GL,MN,BRD,Brainerd,Brainerd Lakes Regional,P,N,16255,"16,218",0.23%,,
+361.0,AL,AK,AKW,Klawock,Klawock,P,N,16224,"16,733",-3.04%,,
+362.0,SO,MS,TUP,Tupelo,Tupelo Regional,P,N,16194,"13,526",19.72%,,
+363.0,NM,MT,BTM,Butte,Bert Mooney,P,N,15773,"16,033",-1.62%,,
+365.0,NM,UT,OGD,Ogden,Ogden-Hinckley,P,N,15582,215,7147.44%,,
+366.0,SO,MS,PIB,Moselle,Hattiesburg/Laurel Regional,P,N,15575,"13,002",19.79%,,
+368.0,CE,KS,HYS,Hays,Hays Regional,P,N,15002,"10,038",49.45%,,
+369.0,GL,SD,PIR,Pierre,Pierre Regional,P,N,14887,"15,885",-6.28%,,
+370.0,GL,MN,INL,International Falls,Falls International/Einarson Field,P,N,14842,"13,277",11.79%,,
+371.0,SO,PR,CPX,Culebra,Benjamin Rivera Noriega,P,N,14663,"18,922",-22.51%,,
+373.0,AL,AK,WRG,Wrangell,Wrangell,P,N,14560,"14,323",1.65%,,
+375.0,GL,SD,ATY,Watertown,Watertown Regional,P,N,14134,"15,532",-9.00%,,
+376.0,CE,NE,EAR,Kearney,Kearney Regional,P,N,14130,"14,684",-3.77%,,
+377.0,SW,TX,VCT,Victoria,Victoria Regional,P,N,14006,"11,293",24.02%,,
+378.0,CE,NE,BFF,Scottsbluff,Scottsbluff/Western Nebraska Regional/Wm B Heilig Field,P,N,13841,"12,052",14.84%,,
+379.0,GL,IL,MWA,Marion,Veterans Airport of Southern Illinois,P,N,13816,"10,558",30.86%,,
+381.0,WP,CA,SMX,Santa Maria,Santa Maria Public/Capt G Allan Hancock Field,P,N,13525,"14,409",-6.14%,,
+382.0,SO,KY,PAH,Paducah,Barkley Regional,P,N,13456,"13,057",3.06%,,
+383.0,NE,ME,RKD,Rockland,Knox County Regional,P,N,13309,"7,047",88.86%,,
+385.0,NM,WA,FHR,Friday Harbor,Friday Harbor,P,N,12898,"12,709",1.49%,,
+386.0,WP,NV,EKO,Elko,Elko Regional,P,N,12881,"10,723",20.12%,,
+387.0,GL,IL,DEC,Decatur,Decatur,P,N,12747,"11,216",13.65%,,
+388.0,NE,RI,WST,Westerly,Westerly State,P,N,12320,"12,328",-0.06%,,
+389.0,NM,CO,ALS,Alamosa,San Luis Valley Regional/Bergman Field,P,N,12232,"11,319",8.07%,,
+390.0,SW,NM,CVN,Clovis,Clovis Regional,P,N,12033,"13,623",-11.67%,,
+391.0,CE,IA,ALO,Waterloo,Waterloo Regional,P,N,12006,"12,885",-6.82%,,
+392.0,AL,AK,YAK,Yakutat,Yakutat,P,N,11923,"12,105",-1.50%,,
+394.0,NE,RI,BID,Block Island,Block Island State,P,N,11867,"15,194",-21.90%,,
+395.0,NM,UT,CDC,Cedar City,Cedar City Regional,P,N,11855,"11,768",0.74%,,
+396.0,AL,AK,GAL,Galena,Edward G Pitka Sr,P,N,11852,"11,758",0.80%,,
+397.0,GL,MN,HIB,Hibbing,Range Regional,P,N,11294,"11,775",-4.08%,,
+398.0,CE,MO,TBN,Fort Leonard Wood (U.S. Army),Waynesville-St Robert Regional Forney Field,P,N,11276,"11,853",-4.87%,,
+400.0,GL,MI,APN,Alpena,Alpena County Regional,P,N,11150,"8,034",38.79%,,
+401.0,NE,ME,BHB,Bar Harbor,Hancock County/Bar Harbor,P,N,11042,"10,478",5.38%,,
+402.0,NE,NH,LEB,Lebanon,Lebanon Municipal,P,N,10934,"10,863",0.65%,,
+403.0,NM,CO,TEX,Telluride,Telluride Regional,P,N,10721,"10,826",-0.97%,,
+404.0,WP,MP,GRO,Northern Islands (Municipality),Benjamin Taisacan Manglona International,P,N,10717,"11,136",-3.76%,,
+405.0,NM,UT,CNY,Moab,Canyonlands Regional,P,N,10625,"19,310",-44.98%,,
+406.0,NM,UT,VEL,Vernal,Vernal Regional,P,N,10578,"13,952",-24.18%,,
+407.0,SO,FL,FXE,Fort Lauderdale,Fort Lauderdale Exec,P,N,10493,"10,625",-1.24%,,
+409.0,WP,CA,BIH,Bishop,Bishop,P,N,10119,"10,007",1.12%,,
+410.0,AL,AK,GST,Gustavus,Gustavus,P,N,10074,"9,584",5.11%,,
+713.0,GL,OH,YNG,Youngstown,Youngstown/Warren Regional,P,N,523,730,-28.36%,,
+412.0,AL,AK,ENM,Emmonak,Emmonak,CS,,9854,"9,760",0.96%,,
+413.0,NM,MT,WYS,West Yellowstone,Yellowstone,CS,,9569,"8,750",9.36%,,
+414.0,GL,ND,JMS,Jamestown,Jamestown Regional,CS,,9516,"10,590",-10.14%,,
+415.0,NM,WA,ORS,Eastsound,Orcas Island,CS,,9512,"8,089",17.59%,,
+416.0,CE,MO,CGI,Cape Girardeau,Cape Girardeau Regional,CS,,9493,"7,563",25.52%,,
+417.0,GL,ND,DVL,Devils Lake,Devils Lake Regional,CS,,9488,"8,051",17.85%,,
+418.0,SO,PR,MAZ,Mayaguez,Eugenio Maria De Hostos,CS,,9207,"8,224",11.95%,,
+419.0,EA,WV,LWB,Lewisburg,Greenbrier Valley,CS,,9011,"8,328",8.20%,,
+421.0,SO,KY,OWB,Owensboro,Owensboro/Daviess County Regional,CS,,8835,"10,822",-18.36%,,
+422.0,NM,CO,CEZ,Cortez,Cortez Municipal,CS,,8820,"9,045",-2.49%,,
+423.0,EA,VA,SHD,Weyers Cave,Shenandoah Valley Regional,CS,,8762,"7,990",9.66%,,
+424.0,GL,MN,TVF,Thief River Falls,Thief River Falls Regional,CS,,8675,"8,418",3.05%,,
+425.0,EA,PA,LNS,Lititz,Lancaster,CS,,8417,"6,264",34.37%,,
+426.0,CE,KS,DDC,Dodge City,Dodge City Regional,CS,,8300,"6,432",29.04%,,
+429.0,CE,KS,LBL,Liberal,Liberal Mid-America Regional,CS,,8181,"8,267",-1.04%,,
+430.0,WP,CA,CEC,Crescent City,Jack McNamara Field,CS,,8027,"7,879",1.88%,,
+431.0,EA,WV,MGW,Morgantown,Morgantown Municipal/Walter L Bill Hart Field,CS,,8017,"6,842",17.17%,,
+433.0,CE,IA,FOD,Fort Dodge,Fort Dodge Regional,CS,,7733,"6,195",24.83%,,
+434.0,SO,AL,BFM,Mobile,Mobile International,CS,,7633,"10,840",-29.58%,,
+436.0,SO,AL,MSL,Muscle Shoals,Northwest Alabama Regional,CS,,7373,"5,907",24.82%,,
+437.0,NM,MT,SDY,Sidney,Sidney-Richland Regional,CS,,7331,"8,020",-8.59%,,
+438.0,GL,MI,IWD,Ironwood,Gogebic/Iron County,CS,,7091,"7,042",0.70%,,
+439.0,NE,MA,PVC,Provincetown,Provincetown Municipal,CS,,7033,"7,746",-9.20%,,
+440.0,AL,AK,UNK,Unalakleet,Unalakleet,CS,,7030,"8,312",-15.42%,,
+441.0,GL,MI,MBL,Manistee,Manistee County/Blacker,CS,,6968,"6,039",15.38%,,
+442.0,SW,NM,SVC,Silver City,Grant County,CS,,6915,"6,973",-0.83%,,
+443.0,SO,MS,GLH,Greenville,Greenville Mid-Delta,CS,,6582,"7,521",-12.49%,,
+444.0,NM,OR,PDT,Pendleton,Eastern Oregon Regional at Pendleton,CS,,6579,"5,544",18.67%,,
+445.0,CE,IA,MCW,Clear Lake,Mason City Municipal,CS,,6564,"5,780",13.56%,,
+448.0,WP,CA,HHR,Hawthorne,Jack Northrop Field/Hawthorne Municipal,CS,,6417,"5,100",25.82%,,
+450.0,AL,AK,HNS,Haines,Haines,CS,,6362,"6,306",0.89%,,
+451.0,EA,NY,OGS,Ogdensburg,Ogdensburg International,CS,,6269,"5,801",8.07%,,
+452.0,NM,WA,W33,Friday Harbor,Friday Harbor,CS,,6167,"4,080",51.15%,,
+453.0,CE,IA,DBQ,Dubuque,Dubuque Regional,CS,,6078,"16,482",-63.12%,,
+455.0,AL,AK,CXF,Coldfoot,Coldfoot,CS,,5985,"5,634",6.23%,,
+457.0,EA,WV,BKW,Beckley,Raleigh County Memorial,CS,,5918,"4,882",21.22%,,
+459.0,AL,AK,AQH,Quinhagak,Quinhagak,CS,,5733,"5,119",11.99%,,
+460.0,AL,AK,HNH,Hoonah,Hoonah,CS,,5667,"5,790",-2.12%,,
+461.0,GL,IN,LAF,West Lafayette,Purdue University,CS,,5647,"2,249",151.09%,,
+462.0,CE,MO,IRK,Kirksville,Kirksville Regional,CS,,5611,"4,281",31.07%,,
+463.0,EA,PA,DUJ,Brookville,Dubois Regional,CS,,5584,"5,568",0.29%,,
+464.0,AL,AK,ANI,Aniak,Aniak,CS,,5579,"4,707",18.53%,,
+465.0,AL,AK,ILI,Iliamna,Iliamna,CS,,5544,"5,749",-3.57%,,
+466.0,AL,AK,FYU,Fort Yukon,Fort Yukon,CS,,5492,"5,506",-0.25%,,
+468.0,AL,AK,VAK,Chevak,Chevak,CS,,5426,"4,704",15.35%,,
+469.0,EA,NY,MSS,Massena,Massena International-Richards Field,CS,,5375,"4,958",8.41%,,
+471.0,NE,ME,AUG,Augusta,Augusta State,CS,,5241,"5,354",-2.11%,,
+472.0,EA,PA,AOO,Altoona,Altoona/Blair County,CS,,5151,"3,231",59.42%,,
+475.0,AL,AK,IIK,Kipnuk,Kipnuk,CS,,4978,"4,466",11.46%,,
+476.0,EA,NY,SLK,Saranac Lake,Adirondack Regional,CS,,4930,"4,944",-0.28%,,
+478.0,WP,CA,MCE,Merced,Merced Yosemite Regional,CS,,4858,"3,798",27.91%,,
+480.0,AL,AK,HPB,Hooper Bay,Hooper Bay,CS,,4801,"4,314",11.29%,,
+482.0,AL,AK,SGY,Skagway,Skagway,CS,,4607,"4,953",-6.99%,,
+483.0,NE,VT,RUT,Rutland,Rutland/Southern Vermont Regional,CS,,4519,"5,228",-13.56%,,
+485.0,EA,WV,PKB,Parkersburg,Mid-Ohio Valley Regional,CS,,4356,"4,391",-0.80%,,
+486.0,AL,AK,SOV,Seldovia,Seldovia,CS,,4309,"3,381",27.45%,,
+487.0,AL,AK,KSM,Saint Mary's,St Mary's,CS,,4250,"4,912",-13.48%,,
+488.0,CE,NE,AIA,Alliance,Alliance Municipal,CS,,4207,"4,328",-2.80%,,
+490.0,WP,CA,IPL,Imperial,Imperial County,CS,,4183,"7,100",-41.08%,,
+491.0,WP,HI,LUP,Kalaupapa,Kalaupapa,CS,,4174,"3,085",35.30%,,
+492.0,AL,AK,WLK,Selawik,Selawik,CS,,4154,"3,974",4.53%,,
+493.0,GL,IL,UIN,Quincy,Quincy Regional-Baldwin Field,CS,,4112,"4,710",-12.70%,,
+494.0,SW,NM,CNM,Carlsbad,Cavern City Air Terminal,CS,,4076,"5,028",-18.93%,,
+495.0,AL,AK,WTK,Noatak,Noatak,CS,,4062,"3,698",9.84%,,
+496.0,SW,AR,HRO,Harrison,Boone County,CS,,4032,"4,565",-11.68%,,
+498.0,AL,AK,Z09,Kasigluk,Kasigluk,CS,,4028,"3,386",18.96%,,
+499.0,AL,AK,PHO,Point Hope,Point Hope,CS,,3998,"4,052",-1.33%,,
+500.0,CE,IA,BRL,Burlington,Southeast Iowa Regional,CS,,3951,"4,076",-3.07%,,
+501.0,WP,HI,MUE,Kamuela,Waimea-Kohala,CS,,3903,"3,598",8.48%,,
+502.0,AL,AK,BVK,Buckland,Buckland,CS,,3835,"3,615",6.09%,,
+504.0,AL,AK,SCM,Scammon Bay,Scammon Bay,CS,,3719,"3,583",3.80%,,
+505.0,AL,AK,D76,Noorvik,Robert /Bob/ Curtis Memorial,CS,,3715,"3,410",8.94%,,
+507.0,AL,AK,MOU,Mountain Village,Mountain Village,CS,,3678,"3,048",20.67%,,
+508.0,WP,AZ,SOW,Show Low,Show Low Regional,CS,,3655,"3,729",-1.98%,,
+510.0,WP,CA,MMH,Mammoth Lakes,Mammoth Yosemite,CS,,3632,"3,966",-8.42%,,
+511.0,AL,AK,KWT,Kwethluk,Kwethluk,CS,,3587,"2,614",37.22%,,
+512.0,AL,AK,CDB,Cold Bay,Cold Bay,CS,,3543,"3,023",17.20%,,
+513.0,EA,PA,BFD,Bradford,Bradford Regional,CS,,3521,"3,897",-9.65%,,
+515.0,AL,AK,A61,Tuntutuliak,Tuntutuliak,CS,,3474,"3,161",9.90%,,
+516.0,AL,AK,0AK,Pilot Station,Pilot Station,CS,,3469,"3,195",8.58%,,
+517.0,AL,AK,Z13,Akiachak,Akiachak,CS,,3448,"3,033",13.68%,,
+518.0,AL,AK,AUK,Alakanuk,Alakanuk,CS,,3430,"2,488",37.86%,,
+519.0,AL,AK,AWI,Wainwright,Wainwright,CS,,3416,"3,095",10.37%,,
+520.0,SO,TN,MKL,Jackson,Jackson Regional,CS,,3383,"3,264",3.65%,,
+521.0,AL,AK,AFE,Kake,Kake,CS,,3372,"3,605",-6.46%,,
+522.0,AL,AK,OOK,Toksook Bay,Toksook Bay,CS,,3342,"3,197",4.54%,,
+523.0,AL,AK,CFK,Chefornak,Chefornak,CS,,3330,"2,913",14.32%,,
+524.0,AL,AK,16A,Nunapitchuk,Nunapitchuk,CS,,3329,"2,845",17.01%,,
+525.0,SW,AR,HOT,Hot Springs,Memorial Field,CS,,3303,"3,727",-11.38%,,
+526.0,AL,AK,HLA,Huslia,Huslia,CS,,3291,"3,304",-0.39%,,
+527.0,AL,AK,SHH,Shishmaref,Shishmaref,CS,,3282,"3,477",-5.61%,,
+528.0,AL,AK,AKP,Anaktuvuk Pass,Anaktuvuk Pass,CS,,3255,"3,000",8.50%,,
+529.0,AL,AK,SVA,Savoonga,Savoonga,CS,,3199,"3,310",-3.35%,,
+530.0,NM,MT,OLF,Wolf Point,L M Clayton,CS,,3183,"3,153",0.95%,,
+532.0,NM,MT,HVR,Havre,Havre City-County,CS,,3095,"2,964",4.42%,,
+533.0,AL,AK,TOG,Togiak,Togiak,CS,,3082,"2,997",2.84%,,
+534.0,AL,AK,DUY,Kongiganak,Kongiganak,CS,,3077,"2,725",12.92%,,
+535.0,AL,AK,SDP,Sand Point,Sand Point,CS,,3075,"2,818",9.12%,,
+536.0,AL,AK,2A9,Kotlik,Kotlik,CS,,3069,"2,557",20.02%,,
+537.0,AL,AK,KVL,Kivalina,Kivalina,CS,,3039,"3,003",1.20%,,
+538.0,NM,MT,GGW,Glasgow,Wokal Field/Glasgow-Valley County,CS,,2970,"2,892",2.70%,,
+540.0,AL,AK,EEK,Eek,Eek,CS,,2920,"2,812",3.84%,,
+541.0,AL,AK,VDZ,Valdez,Valdez Pioneer Field,CS,,2874,"4,235",-32.14%,,
+543.0,CE,MO,BBG,Branson,Branson,CS,,2856,"2,607",9.55%,,
+545.0,AL,AK,GAM,Gambell,Gambell,CS,,2855,"3,142",-9.13%,,
+547.0,AL,AK,RSH,Russian Mission,Russian Mission,CS,,2807,"2,303",21.88%,,
+549.0,AL,AK,4A2,Atmautluak,Atmautluak,CS,,2733,"2,403",13.73%,,
+550.0,GL,MI,MKG,Muskegon,Muskegon County,CS,,2729,"4,521",-39.64%,,
+551.0,AL,AK,MDM,Marshall,Marshall Don Hunter Sr,CS,,2724,"2,514",8.35%,,
+552.0,CE,NE,MCK,McCook,McCook Ben Nelson Regional,CS,,2707,"2,329",16.23%,,
+553.0,AL,AK,MCG,McGrath,McGrath,CS,,2676,"2,575",3.92%,,
+554.0,AL,AK,AKI,Akiak,Akiak,CS,,2674,"2,367",12.97%,,
+555.0,WP,HI,HNM,Hana,Hana,CS,,2656,"2,085",27.39%,,
+556.0,AL,AK,TLT,Tuluksak,Tuluksak,CS,,2628,"2,242",17.22%,,
+557.0,SW,NM,GUP,Gallup,Gallup Municipal,CS,,2619,"2,184",19.92%,,
+559.0,SW,AR,ELD,El Dorado,South Arkansas Regional at Goodwin Field,CS,,2560,"3,144",-18.58%,,
+560.0,AL,AK,IAN,Kiana,Bob Baker Memorial,CS,,2555,"2,759",-7.39%,,
+561.0,AL,AK,GGV,Kwigillingok,Kwigillingok,CS,,2534,"2,241",13.07%,,
+562.0,AL,AK,KLG,Upper Kalskag (native name: Kalskag),Kalskag,CS,,2524,"2,029",24.40%,,
